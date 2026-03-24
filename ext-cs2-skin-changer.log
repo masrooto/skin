@@ -1,0 +1,4 @@
+﻿  main.cpp
+C:\Users\Administrator\Desktop\cs 2 external\cs2-skin-changer-master\ext-cs2-skin-changer\ext\skindb.h(4,10): error C1083: içerme dosyası açılamıyor: 'curl/curl.h': No such file or directory
+  ('src/main.cpp' kaynak dosyası derleniyor)
+  
